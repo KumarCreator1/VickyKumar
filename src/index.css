@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* 1. Define Font-Face configurations pointing to your public folder */
+@font-face {
+  font-family: 'PP Fragment Glare';
+  src: url('/fonts/PPFragment-GlareLight.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Departure Mono';
+  src: url('/fonts/DepartureMono-Regular.woff2') format('woff2'),
+       url('/fonts/DepartureMono-Regular.woff') format('woff'),
+       url('/fonts/DepartureMono-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'twitterchirp';
+  src: url('/fonts/twitterchirp.ttf') format('ttf');
+  font-display: swap;
+}
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+
+
+/* 2. Extend Tailwind v4 configuration via native CSS theme variables */
+@theme {
+  --font-fragment: 'PP Fragment Glare', serif;
+  --font-departure: 'Departure Mono', monospace;
+}
