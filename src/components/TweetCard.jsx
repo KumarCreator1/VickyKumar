@@ -15,7 +15,7 @@ const TweetCard = ({
       <div className="flex justify-between items-start">
         <div className="flex items-center gap-3">
           {/* Avatar */}
-          <div className="w-10 h-10 rounded-full overflow-hidden bg-gray-100 flex-shrink-0">
+          <div className="w-10 h-10 rounded-full overflow-hidden bg-gray-100 shrink-0">
             {avatarUrl ? (
               <a
                 className="cursor-pointer"
@@ -50,7 +50,7 @@ const TweetCard = ({
                 <svg
                   viewBox="0 0 24 24"
                   aria-label="Verified account"
-                  className="w-[18px] h-[18px] text-[#1d9bf0] fill-current"
+                  className="w-4.5 h-4.5 text-[#1d9bf0] fill-current"
                 >
                   <g>
                     <path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.918-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.337 2.25c-.416-.165-.866-.25-1.336-.25-2.21 0-3.918 1.792-3.918 4 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.52.828 2.85 2.043 3.52-.05.337-.08.685-.08 1.03 0 2.21 1.71 3.998 3.918 3.998.336 0 .666-.046.98-.13 1.144 1.14 2.69 1.84 4.39 1.84s3.246-.7 4.39-1.84c.314.084.644.13.98.13 2.21 0 3.918-1.792 3.918-4 0-.345-.028-.693-.08-1.03 1.215-.67 2.043-2 2.043-3.52zm-10.43 3.54l-3.26-3.26 1.41-1.41 1.85 1.85 4.54-4.54 1.41 1.41-5.95 5.95z" />

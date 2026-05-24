@@ -14,11 +14,11 @@ const ExpandableBio = () => {
 
   return (
     <div className="font-fragment text-[18px] text-[#5a5a5a] flex flex-col items-center  bg-[#ffffff]">
-      <div className="relative w-full bg-[#fff] ">
+      <div className="relative w-full bg-white ">
         <TweetNav activeTab={activeTab} setActiveTab={setActiveTab} />
         <div
           className={` overflow-hidden transition-[max-height] bg-[#ffffff] duration-500 ease-in-out ${
-            isExpanded ? "max-h-fit" : "max-h-[400px]"
+            isExpanded ? "max-h-fit" : "max-h-100"
           }`}
         >
           {/* 2. REPLACE COLUMNS-2 WITH A FLEX CONTAINER */}
@@ -57,7 +57,7 @@ const ExpandableBio = () => {
 
         {/* fading overlay */}
         {!isExpanded && (
-          <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-white to-transparent pointer-events-none"></div>
+          <div className="absolute bottom-0 left-0 right-0 h-40 bg-linear-to-t from-white to-transparent pointer-events-none"></div>
         )}
       </div>
       {/* readmore button */}
