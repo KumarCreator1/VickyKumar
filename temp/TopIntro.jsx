@@ -9,7 +9,7 @@ const intro = () => {
         <div className="w-4/12 h-auto bg-gray-100 flex flex-col  ">
           <img
             className="h-62.5 w-62.5 ml-12 mt-9  overflow-hidden transition-transform duration-300 ease-out rounded-3xl hover:-rotate-5"
-            src="/assets/image.png"
+            src="/assets/image.jpg"
             alt=""
           />
           <h1 className="text-4xl font-extrabold font-fragment text-gray-700 mt-12 ml-12">

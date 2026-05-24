@@ -1,16 +1,16 @@
 import React from "react";
 
 const TweetCard = ({
-  name,
-  handle = "nirudhuuu",
+  userName,
+  handle,
   avatarUrl,
   content,
-  mediaUrl,
+  tweetImage,
   postUrl,
   isVerified = true,
 }) => {
   return (
-    <div className="bg-white border border-r-2 border-1 border-gray-400 rounded-xl p-4 mb-2 w-full h-fit max-w-sm transition-shadow hover:shadow-2xl break-inside-avoid">
+    <div className="bg-white border-2  border-gray-300 rounded-xl p-4 mb-2 w-full inline-block h-fit max-w-sm transition-shadow hover:shadow-2xl break-inside-avoid">
       {/* Header Profile Section */}
       <div className="flex justify-between items-start">
         <div className="flex items-center gap-3">
@@ -25,8 +25,8 @@ const TweetCard = ({
               >
                 <img
                   src={avatarUrl}
-                  alt={name}
-                  className="w-full h-full object-cover"
+                  alt={avatarUrl}
+                  className="w-full h-full object-cover object-[80%_50%]"
                 />
               </a>
             ) : (
@@ -43,7 +43,7 @@ const TweetCard = ({
                 rel="noopener noreferrer"
               >
                 <span className="font-bold text-[#0f1419] text-[15px] hover:underline cursor-pointer">
-                  {name}
+                  {userName}
                 </span>
               </a>
               {isVerified && (
@@ -95,10 +95,10 @@ const TweetCard = ({
       </div>
 
       {/* Attached Media */}
-      {mediaUrl && (
+      {tweetImage && (
         <div className="mt-3 rounded-2xl overflow-hidden border border-gray-200">
           <img
-            src={mediaUrl}
+            src={tweetImage}
             alt="Project showcase"
             className="w-full h-auto object-cover hover:opacity-95 transition-opacity"
           />

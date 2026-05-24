@@ -5,8 +5,8 @@ import Right from "./Right.jsx";
 
 const Intro = () => {
   return (
-    <div className="w-screen h-screen bg-white flex justify-center">
-      <div className="w-4/6 bg-white h-full flex justify-center border-x-2 border-dashed border-[#9e9999]">
+    <div className="w-screen h-screen bg-[#ffffff] flex justify-center">
+      <div className="w-4/6 bg-white h-full flex justify-center border-x-2 border-dashed border-[#bfc6c7]">
         {/* <ProfileSidebar /> */}
         <ProfileSidebar />
         <Right />

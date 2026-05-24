@@ -1,68 +1,63 @@
 import React, { useState } from "react";
 import TweetCard from "../components/TweetCard";
 import TweetNav from "../components/TweetNav";
+import { tweetData } from "../Data/tweet";
 
 const ExpandableBio = () => {
   const [isExpanded, setIsExpanded] = useState(false);
+  const [activeTab, setActiveTab] = useState("technology");
+  const currentTweets = tweetData[activeTab];
+
+  // 1. SPLIT THE DATA INTO TWO COLUMNS
+  const leftColumnTweets = currentTweets.filter((_, index) => index % 2 === 0);
+  const rightColumnTweets = currentTweets.filter((_, index) => index % 2 !== 0);
 
   return (
     <div className="font-fragment text-[18px] text-[#5a5a5a] flex flex-col items-center  bg-[#ffffff]">
       <div className="relative w-full bg-[#fff] ">
-        <TweetNav />
+        <TweetNav activeTab={activeTab} setActiveTab={setActiveTab} />
         <div
-          className={` overflow-auto transition-[max-height] bg-[#ffffff] duration-500 ease-in-out columns-2 gap-1 ${
-            isExpanded ? "max-h-[1000px]" : "max-h-[250px]"
+          className={` overflow-hidden transition-[max-height] bg-[#ffffff] duration-500 ease-in-out ${
+            isExpanded ? "max-h-fit" : "max-h-[400px]"
           }`}
         >
-          <TweetCard
-            name="Vicky 🇮🇳"
-            handle="kumarcreator1"
-            avatarUrl="/assets/image.png"
-            content="Building in public is not just a trend, it's a mindset. Embrace the journey, share your wins and losses, and watch your community grow. #buildinpublic #startups"
-            mediaUrl="/assets/image.png"
-            postUrl="https://twitter.com/nirudhuuu/status/1710964418634194432?s=20"
-          />
-          <TweetCard
-            name="Vicky 🇮🇳"
-            handle="kumarcreator1"
-            avatarUrl="/assets/image.png"
-            content="Building in public is not just a trend, it's a mindset. Embrace the journey, share your wins and losses, and watch your community grow. #buildinpublic #startups"
-            postUrl="https://twitter.com/nirudhuuu/status/1710964418634194432?s=20"
-          />
-          <TweetCard
-            name="Vicky 🇮🇳"
-            handle="kumarcreator1"
-            avatarUrl="/assets/image.png"
-            content="Building in public is not just a trend, it's a mindset. Embrace the journey, share your wins and losses, and watch your community grow. #buildinpublic #startups"
-            postUrl="https://twitter.com/nirudhuuu/status/1710964418634194432?s=20"
-          />
-          <TweetCard
-            name="Vicky 🇮🇳"
-            handle="kumarcreator1"
-            avatarUrl="/assets/image.png"
-            content="Building in public is not just a trend, it's a mindset. Embrace the journey, share your wins and losses, and watch your community grow. #buildinpublic #startups"
-            postUrl="https://twitter.com/nirudhuuu/status/1710964418634194432?s=20"
-          />
-          <TweetCard
-            name="Vicky 🇮🇳"
-            handle="kumarcreator1"
-            avatarUrl="/assets/image.png"
-            content="Building in public is not just a trend, it's a mindset. Embrace the journey, share your wins and losses, and watch your community grow. #buildinpublic #startups"
-            postUrl="https://twitter.com/nirudhuuu/status/1710964418634194432?s=20"
-          />
-          <TweetCard
-            name="Vicky 🇮🇳"
-            handle="kumarcreator1"
-            avatarUrl="/assets/image.png"
-            content="Building in public is not just a trend, it's a mindset. Embrace the journey, share your wins and losses, and watch your community grow. #buildinpublic #startups"
-            mediaUrl="/assets/image.png"
-            postUrl="https://twitter.com/nirudhuuu/status/1710964418634194432?s=20"
-          />
+          {/* 2. REPLACE COLUMNS-2 WITH A FLEX CONTAINER */}
+          <div className="flex flex-col md:flex-row gap-4 items-start w-full px-2">
+            {/* Left Column */}
+            <div className="flex flex-col gap-4 w-full md:w-1/2">
+              {leftColumnTweets.map((tweet) => (
+                <TweetCard
+                  key={tweet.id}
+                  name={tweet.name}
+                  handle={tweet.handle}
+                  avatarUrl={tweet.avatarUrl}
+                  content={tweet.content}
+                  tweetImage={tweet.tweetImage}
+                  postUrl={tweet.postUrl}
+                />
+              ))}
+            </div>
+
+            {/* Right Column */}
+            <div className="flex flex-col gap-4 w-full md:w-1/2">
+              {rightColumnTweets.map((tweet) => (
+                <TweetCard
+                  key={tweet.id}
+                  name={tweet.name}
+                  handle={tweet.handle}
+                  avatarUrl={tweet.avatarUrl}
+                  content={tweet.content}
+                  tweetImage={tweet.tweetImage}
+                  postUrl={tweet.postUrl}
+                />
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* fading overlay */}
         {!isExpanded && (
-          <div className="absolute bottom-0 left-0 right-0 h-50 bg-gradient-to-t from-white to-transparent pointer-events-none"></div>
+          <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-white to-transparent pointer-events-none"></div>
         )}
       </div>
       {/* readmore button */}
