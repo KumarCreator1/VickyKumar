@@ -9,7 +9,7 @@ const Intro = () => {
       <div className="w-4/6 bg-white h-full flex justify-center border-x-2 border-dashed border-[#9e9999]">
         {/* <ProfileSidebar /> */}
         <ProfileSidebar />
-        <Right/>
+        <Right />
       </div>
     </div>
   );

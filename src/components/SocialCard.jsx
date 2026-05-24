@@ -15,9 +15,7 @@ const SocialCard = ({
       {/* Header: Logo and Platform Name */}
       <div className="flex items-center font-fragment gap-3 mb-4">
         {iconElement}
-        <span className=" text-gray-800 text-[15px]">
-          {platformName}
-        </span>
+        <span className=" text-gray-800 text-[15px]">{platformName}</span>
       </div>
 
       {/* Stats and Info */}
@@ -25,13 +23,13 @@ const SocialCard = ({
       <p className="text-[14px] text-gray-500 mb-6">{followers}</p>
 
       {/* Action Button */}
-     <a href={buttonUrl} target="_blank" rel="noopener noreferrer">
-       <button
-        className={`w-full py-2.5 rounded-xl cursor-pointer text-white text-[14px] font-medium transition-opacity hover:opacity-90 ${buttonColorClass}`}
-      >
-        {buttonText}
-      </button>
-     </a>
+      <a href={buttonUrl} target="_blank" rel="noopener noreferrer">
+        <button
+          className={`w-full py-2.5 rounded-xl cursor-pointer text-white text-[14px] font-medium transition-opacity hover:opacity-90 ${buttonColorClass}`}
+        >
+          {buttonText}
+        </button>
+      </a>
     </div>
   );
 };
@@ -64,7 +62,7 @@ const SocialConnections = () => {
         followers="10+ connections"
         buttonText="connect"
         buttonUrl="https://linkedin.com/in/kumarcreator1"
-        buttonColorClass="bg-[#2e7cca]" 
+        buttonColorClass="bg-[#2e7cca]"
         iconElement={
           <div className="w-10 h-10 bg-[#0a66c2] rounded-xl flex items-center justify-center text-white flex-shrink-0">
             <svg viewBox="0 0 24 24" className="w-5 h-5 fill-current">

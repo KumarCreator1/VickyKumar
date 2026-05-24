@@ -10,7 +10,7 @@ const ExpandableBio = () => {
       <div className="relative w-full bg-[#fff] ">
         <TweetNav />
         <div
-          className={` overflow-auto transition-[max-height] bg-[#ffffff] duration-500 ease-in-out columns-2 gap-2 ${
+          className={` overflow-auto transition-[max-height] bg-[#ffffff] duration-500 ease-in-out columns-2 gap-1 ${
             isExpanded ? "max-h-[1000px]" : "max-h-[250px]"
           }`}
         >

@@ -1,12 +1,12 @@
-import React from 'react'
-import SocialCard from '../components/SocialCard.jsx'
+import React from "react";
+import SocialCard from "../components/SocialCard.jsx";
 
 const Connect = () => {
   return (
     <div>
-      <SocialCard/>
+      <SocialCard />
     </div>
-  )
-}
+  );
+};
 
-export default Connect
+export default Connect;

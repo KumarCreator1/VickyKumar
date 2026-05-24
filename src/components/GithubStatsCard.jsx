@@ -1,17 +1,16 @@
 import React from "react";
-import {GitHubCalendar} from "react-github-calendar";
+import { GitHubCalendar } from "react-github-calendar";
 
 const GithubStatsCard = ({ username = "kumarcreator1" }) => {
   // The image shows a greyscale/monochrome theme rather than GitHub's default green.
   // We can customize the exact colors of the squares here (from lightest to darkest).
   const explicitTheme = {
-    light: ['#ebedf0', '#e5e7eb', '#d1d5db', '#9ca3af', '#4b5563'],
-    dark: ['#ebedf0', '#e5e7eb', '#d1d5db', '#9ca3af', '#4b5563'],
+    light: ["#ebedf0", "#e5e7eb", "#d1d5db", "#9ca3af", "#4b5563"],
+    dark: ["#ebedf0", "#e5e7eb", "#d1d5db", "#9ca3af", "#4b5563"],
   };
 
   return (
     <div className="bg-white border border-gray-200 rounded-2xl p-6 w-full max-w-3xl shadow-sm font-fragment">
-      
       {/* 1. Header Section */}
       <div className="flex items-center justify-between mb-8">
         <div className="flex items-center gap-4">
@@ -26,28 +25,27 @@ const GithubStatsCard = ({ username = "kumarcreator1" }) => {
             <p className="text-gray-500 font-mono text-sm">kumarcreator1</p>
           </div>
         </div>
-        
+
         {/* Follow Button */}
-       <a  className="" href="https://github.com/kumarcreator1">
-         <button className="px-5 cursor-pointer py-1.5 border border-gray-200 rounded-full text-sm font-medium hover:bg-gray-50 transition-colors">
-          follow
-        </button>
-       </a>
+        <a className="" href="https://github.com/kumarcreator1">
+          <button className="px-5 cursor-pointer py-1.5 border border-gray-200 rounded-full text-sm font-medium hover:bg-gray-50 transition-colors">
+            follow
+          </button>
+        </a>
       </div>
 
       {/* 2. The Heatmap Grid */}
       <div className="flex justify-center w-full overflow-hidden">
-        <GitHubCalendar 
-          username={username} 
+        <GitHubCalendar
+          username={username}
           theme={explicitTheme}
           colorScheme="light"
-          blockSize={12}      // Size of each square
-          blockMargin={4}     // Space between squares
-          fontSize={12}       // Font size of the months/text
+          blockSize={12} // Size of each square
+          blockMargin={4} // Space between squares
+          fontSize={12} // Font size of the months/text
           hideTotalCount={true} // Hides the default title to match your UI
         />
       </div>
-      
     </div>
   );
 };

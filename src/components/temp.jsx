@@ -19,7 +19,6 @@ const ReadMoreComponent = () => {
         </div>
 
         {/* Fading Gradient Overlay - Only renders when collapsed */}
-        
       </div>
 
       {/* Persistent Read More / Read Less Button */}

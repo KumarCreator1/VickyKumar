@@ -8,31 +8,43 @@ const TweetCard = ({
   mediaUrl,
   postUrl,
   isVerified = true,
-
 }) => {
   return (
-    <div className="bg-white border border-r-2 border-1 border-gray-400 rounded-xl p-4 mb-2 w-full h-fit max-w-sm transition-shadow hover:shadow-md break-inside-avoid">
+    <div className="bg-white border border-r-2 border-1 border-gray-400 rounded-xl p-4 mb-2 w-full h-fit max-w-sm transition-shadow hover:shadow-2xl break-inside-avoid">
       {/* Header Profile Section */}
       <div className="flex justify-between items-start">
         <div className="flex items-center gap-3">
           {/* Avatar */}
           <div className="w-10 h-10 rounded-full overflow-hidden bg-gray-100 flex-shrink-0">
             {avatarUrl ? (
-              <a className="cursor-pointer" href="https://twitter.com/nirudhuuu" target="_blank" rel="noopener noreferrer">
-                <img src={avatarUrl} alt={name} className="w-full h-full object-cover" />
+              <a
+                className="cursor-pointer"
+                href="https://twitter.com/nirudhuuu"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src={avatarUrl}
+                  alt={name}
+                  className="w-full h-full object-cover"
+                />
               </a>
             ) : (
               <div className="w-full h-full bg-gray-300" />
             )}
           </div>
-          
+
           {/* Name & Handle */}
           <div className="flex flex-col">
             <div className="flex items-center gap-1">
-              <a href={`https://twitter.com/${handle}`} target="_blank" rel="noopener noreferrer">
+              <a
+                href={`https://twitter.com/${handle}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <span className="font-bold text-[#0f1419] text-[15px] hover:underline cursor-pointer">
-                {name}
-              </span>
+                  {name}
+                </span>
               </a>
               {isVerified && (
                 <svg
@@ -46,20 +58,33 @@ const TweetCard = ({
                 </svg>
               )}
             </div>
-            <a href={`https://twitter.com/${handle}`} target="_blank" rel="noopener noreferrer">
-              <span className="text-[#536471] text-[15px] cursor-pointer hover:underline">@{handle}</span>
+            <a
+              href={`https://twitter.com/${handle}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="text-[#536471] text-[15px] cursor-pointer hover:underline">
+                @{handle}
+              </span>
             </a>
           </div>
         </div>
 
         {/* Twitter/X Logo */}
         <div className="text-[#536471]">
-          <a href={postUrl || `https://twitter.com/${handle}`} target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" className="w-5 h-5 fill-current">
-            <g>
-              <path d="M23.643 4.937c-.835.37-1.732.62-2.675.733.962-.576 1.7-1.49 2.048-2.578-.9.534-1.897.922-2.958 1.13-.85-.904-2.06-1.47-3.4-1.47-2.572 0-4.658 2.086-4.658 4.66 0 .364.042.718.12 1.06-3.873-.195-7.304-2.05-9.602-4.868-.4.69-.63 1.49-.63 2.342 0 1.616.823 3.043 2.072 3.878-.764-.025-1.482-.234-2.11-.583v.06c0 2.257 1.605 4.14 3.737 4.568-.392.106-.803.162-1.227.162-.3 0-.593-.028-.877-.082.593 1.85 2.313 3.198 4.352 3.234-1.595 1.25-3.604 1.995-5.786 1.995-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.093 7.14 2.093 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.402-.014-.602.91-.658 1.7-1.477 2.323-2.41z"></path>
-            </g>
-          </svg>
+          <a
+            href={postUrl || `https://twitter.com/${handle}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              className="w-5 h-5 fill-current hover:fill-[#1DA1F2] transition-all ease-in-out duration-250  hover:scale-150 "
+            >
+              <g>
+                <path d="M23.643 4.937c-.835.37-1.732.62-2.675.733.962-.576 1.7-1.49 2.048-2.578-.9.534-1.897.922-2.958 1.13-.85-.904-2.06-1.47-3.4-1.47-2.572 0-4.658 2.086-4.658 4.66 0 .364.042.718.12 1.06-3.873-.195-7.304-2.05-9.602-4.868-.4.69-.63 1.49-.63 2.342 0 1.616.823 3.043 2.072 3.878-.764-.025-1.482-.234-2.11-.583v.06c0 2.257 1.605 4.14 3.737 4.568-.392.106-.803.162-1.227.162-.3 0-.593-.028-.877-.082.593 1.85 2.313 3.198 4.352 3.234-1.595 1.25-3.604 1.995-5.786 1.995-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.093 7.14 2.093 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.402-.014-.602.91-.658 1.7-1.477 2.323-2.41z"></path>
+              </g>
+            </svg>
           </a>
         </div>
       </div>
