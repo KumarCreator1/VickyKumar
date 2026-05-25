@@ -5,10 +5,10 @@ const ExpandableBio = () => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
-    <div className="font-fragment px-8 py-4 text-[18px] text-[#5a5a5a] flex flex-col items-center bg-white">
+    <div className="font-fragment pl-4 md:pl-8 py-4 text-[18px] text-[#5a5a5a] flex flex-col items-center bg-white">
       <div className="relative pt-6">
         <div
-          className={`overflow-hidden transition-[max-height] duration-500 ease-in-out ${
+          className={`overflow-hidden md:flex md:justify-center md:items-start transition-[max-height] duration-500 ease-in-out ${
             isExpanded ? "max-h-[1000px]" : "max-h-[250px]"
           }`}
         >
@@ -16,7 +16,7 @@ const ExpandableBio = () => {
         </div>
 
         {!isExpanded && (
-          <div className="absolute bottom-0 left-0 right-0 h-50 bg-gradient-to-t from-white to-transparent pointer-events-none"></div>
+          <div className="absolute bottom-0 left-0 right-0 h-[200px] bg-gradient-to-t from-white to-transparent pointer-events-none"></div>
         )}
       </div>
 

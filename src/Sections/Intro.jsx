@@ -6,7 +6,7 @@ import Right from "./Right.jsx";
 const Intro = () => {
   return (
     <div className="w-screen h-screen bg-[#ffffff] flex justify-center">
-      <div className="w-4/6 bg-white h-full flex justify-center border-x-2 border-dashed border-[#bfc6c7]">
+      <div className="w-full md:w-5/6 lg:w-4/6 bg-white min-h-screen flex flex-col md:flex-row border-x-0 md:border-x-2 border-dashed border-[#bfc6c7]">
         {/* <ProfileSidebar /> */}
         <ProfileSidebar />
         <Right />

@@ -158,8 +158,8 @@ const MobileHighlight = ({ children }) => (
 
 const ProfileSidebar = () => {
   return (
-    <div className="w-4/12 h-auto bg-white flex flex-col">
-      <div className="relative z-0 ml-12 mt-9 w-max group">
+    <div className="w-full md:w-4/12 h-auto bg-white flex flex-col items-center md:items-start pb-10 md:pb-0">
+      <div className="relative z-0 mt-10 md:mt-9 md:ml-12 w-max group">
         {/* 
           2. Positioned SVG absolute, centered using translate, and placed behind image using -z-10
           3. Added viewBox="-30 -40 330 330" so the path scales correctly 

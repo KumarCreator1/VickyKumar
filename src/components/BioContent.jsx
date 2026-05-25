@@ -2,7 +2,7 @@ import React from "react";
 
 const BioContent = () => {
   return (
-    <div>
+    <div className="flex flex-col justify-center items-start">
       <p>
         <span className="font-extrabold text-4xl text-black">I</span> am a
         Computer Science and Engineering student specializing in{" "}
@@ -19,6 +19,7 @@ const BioContent = () => {
         scalable, on-device AI solutions that prioritize user privacy while
         delivering robust functionality.
       </p>
+      <br />
       <br />
       <p>
         My development experience spans across building complex full-stack

@@ -3,7 +3,7 @@ import TweetCard from "../components/TweetCard";
 import TweetNav from "../components/TweetNav";
 import { tweetData } from "../Data/tweet";
 
-const ExpandableBio = () => {
+const Tweet = () => {
   const [isExpanded, setIsExpanded] = useState(false);
   const [activeTab, setActiveTab] = useState("technology");
   const currentTweets = tweetData[activeTab];
@@ -28,7 +28,7 @@ const ExpandableBio = () => {
               {leftColumnTweets.map((tweet) => (
                 <TweetCard
                   key={tweet.id}
-                  name={tweet.name}
+                  userName={tweet.userName}
                   handle={tweet.handle}
                   avatarUrl={tweet.avatarUrl}
                   content={tweet.content}
@@ -43,7 +43,7 @@ const ExpandableBio = () => {
               {rightColumnTweets.map((tweet) => (
                 <TweetCard
                   key={tweet.id}
-                  name={tweet.name}
+                  userName={tweet.userName}
                   handle={tweet.handle}
                   avatarUrl={tweet.avatarUrl}
                   content={tweet.content}
@@ -89,4 +89,4 @@ const ExpandableBio = () => {
   );
 };
 
-export default ExpandableBio;
+export default Tweet;
